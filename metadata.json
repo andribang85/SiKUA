@@ -1,0 +1,6 @@
+{
+  "name": "KUA Kedondong",
+  "description": "Sistem Informasi KUA Kecamatan Kedondong, Pesawaran, Lampung dengan pendaftaran nikah online, jadwal penghulu, bimbingan perkawinan, wakaf, zakat, pengaduan, dan AI Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
